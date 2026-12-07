@@ -7,6 +7,7 @@ bootstrap__active_users_passwords:
   siddarth: '{{lookup("community.general.passwordstore", "users/siddarth/sudo")}}'
   vedran:   '{{lookup("community.general.passwordstore", "users/vedran/sudo")}}'
   yakimant: '{{lookup("community.general.passwordstore", "users/yakimant/sudo")}}'
+# TODO: remove from bootstrap role
 bootstrap__admin_pass:                        '{{lookup("community.general.passwordstore", "hosts/admin/pass-hash")}}'
 bootstrap__root_pass:                         '{{lookup("community.general.passwordstore", "hosts/root/pass-hash")}}'
 # Consul
