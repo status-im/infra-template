@@ -478,9 +478,9 @@ def main():
 
     fail_states = set([State.MISSING, State.WRONG_VERSION, State.NOT_PUSHED])
     if args.fail_dirty:
-        fail_states.append(State.DIRTY)
+        fail_states.add(State.DIRTY)
     if args.fail_detached:
-        fail_states.append(State.DETACHED)
+        fail_states.add(State.DETACHED)
     if fail_states.intersection([r.state for r in processed_roles.values()]):
         exit(1)
 
